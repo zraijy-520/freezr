@@ -102,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 10 - xiaohe
   type: vmess
   server: 87.229.48.6
